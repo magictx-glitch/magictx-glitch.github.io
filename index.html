@@ -630,7 +630,9 @@
   }
   .gallery-more {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
+    gap: 10px;
     margin-top: 14px;
   }
   .gallery-more a {
@@ -644,6 +646,11 @@
     box-shadow: var(--shadow);
     font-size: 13.5px;
     font-weight: 700;
+  }
+  .gallery-more a.more-gallery {
+    background: var(--accent-soft);
+    border-color: rgba(245, 158, 11, 0.45);
+    color: var(--accent);
   }
   @media (prefers-reduced-motion: no-preference) {
     html { scroll-behavior: smooth; }
@@ -923,7 +930,8 @@
       </div>
 
       <div class="gallery-more">
-        <a href="https://m.blog.naver.com/spyskin" target="_blank" rel="noopener">블로그에서 작업 과정 더 보기 →</a>
+        <a class="more-gallery" href="gallery.html">시공 갤러리 전체보기 →</a>
+        <a class="more-blog" href="https://m.blog.naver.com/spyskin" target="_blank" rel="noopener">블로그에서 더 보기 →</a>
       </div>
     </section>
 
