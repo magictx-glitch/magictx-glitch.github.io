@@ -140,6 +140,67 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
+  "@type": "ImageGallery",
+  "@id": "https://magictx-glitch.github.io/#gallery",
+  "name": "탑외형복원 시공 전·후 사진",
+  "url": "https://magictx-glitch.github.io/#gallery",
+  "about": { "@id": "https://magictx-glitch.github.io/#business" },
+  "inLanguage": "ko",
+  "image": [
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://magictx-glitch.github.io/images/juniper-garnish-before.jpg",
+      "width": 960,
+      "height": 540,
+      "caption": "동탄 가니쉬복원 테슬라 모델 Y 주니퍼 뒷범퍼 무광 가니쉬 찍힘·스크래치 시공 전",
+      "description": "주차 중 깊게 찍히고 긁혀 손상 자국이 선명하게 남은 테슬라 모델 Y 주니퍼 뒷범퍼 하단 무광 가니쉬."
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://magictx-glitch.github.io/images/juniper-garnish-after.jpg",
+      "width": 960,
+      "height": 540,
+      "caption": "동탄 가니쉬복원 테슬라 모델 Y 주니퍼 뒷범퍼 무광 가니쉬 복원 시공 후",
+      "description": "신품 교체 없이 엠보 질감 그대로 깔끔하게 복원한 테슬라 모델 Y 주니퍼 뒷범퍼 하단 무광 가니쉬."
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://magictx-glitch.github.io/images/g80-door-before.jpg",
+      "width": 960,
+      "height": 540,
+      "caption": "동탄 외형복원 제네시스 G80 조수석 뒷도어·휠 아치 스크래치 시공 전",
+      "description": "앞도어 끝단부터 뒷도어 하단, 휠 아치 경계까지 길게 긁힌 제네시스 G80 조수석 도어."
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://magictx-glitch.github.io/images/g80-door-after.jpg",
+      "width": 960,
+      "height": 540,
+      "caption": "동탄 외형복원 제네시스 G80 조수석 뒷도어·휠 아치 복원 시공 후",
+      "description": "자차 보험 처리로 도어 라인과 GRY 색감을 주변 패널과 맞춰 복원한 제네시스 G80 조수석 도어."
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://magictx-glitch.github.io/images/seltos-door-before.jpg",
+      "width": 960,
+      "height": 540,
+      "caption": "동탄 외형복원 기아 셀토스 운전석 뒷도어 덴트 시공 전",
+      "description": "뒷도어 하단에 넓게 찌그러지고 접혀 면이 일그러진 흰색 기아 셀토스 운전석 뒷도어."
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://magictx-glitch.github.io/images/seltos-door-after.jpg",
+      "width": 960,
+      "height": 540,
+      "caption": "동탄 외형복원 기아 셀토스 운전석 뒷도어 복원 시공 후",
+      "description": "찌그러짐과 접힘 없이 면과 라인을 살려 매끄럽게 복원한 기아 셀토스 운전석 뒷도어."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
     {
@@ -484,6 +545,110 @@
     color: var(--muted);
   }
 
+  .gallery {
+    margin-bottom: 30px;
+    scroll-margin-top: 16px;
+  }
+  .gallery-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .case-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: var(--shadow);
+  }
+  .case-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .case-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 6px;
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+  .case-card h3 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    word-break: keep-all;
+  }
+  .case-desc {
+    margin: 0 0 12px;
+    font-size: 13.5px;
+    color: var(--muted);
+    word-break: keep-all;
+  }
+  .ba-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .ba-item {
+    position: relative;
+    margin: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--surface-2);
+    aspect-ratio: 4 / 3;
+  }
+  .ba-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .ba-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    line-height: 1.2;
+    padding: 4px 9px;
+    border-radius: 999px;
+  }
+  .ba-badge.before {
+    background: rgba(20, 22, 27, 0.78);
+    color: #ffffff;
+  }
+  .ba-badge.after {
+    background: var(--accent-bright);
+    color: #14161b;
+  }
+  .gallery-more {
+    display: flex;
+    justify-content: center;
+    margin-top: 14px;
+  }
+  .gallery-more a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 16px;
+    border-radius: 999px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+    font-size: 13.5px;
+    font-weight: 700;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+  }
+
   .faq-list {
     display: flex;
     flex-direction: column;
@@ -625,6 +790,7 @@
 
       <div class="hero-actions">
         <a class="btn-primary" href="tel:010-4459-7212">전화 견적 상담</a>
+        <a class="btn-ghost" href="#gallery">시공 전·후 보기</a>
         <a class="btn-ghost" href="#services">시공 안내 보기</a>
       </div>
 
@@ -694,6 +860,73 @@
       </article>
     </section>
 
+    <section class="gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="sec-head">
+        <h2 id="gallery-title">시공 전·후 사진</h2>
+        <p>직접 시공한 실제 작업 사례입니다. 더 많은 작업 과정은 블로그에서 보실 수 있습니다.</p>
+      </div>
+
+      <div class="gallery-list">
+        <article class="case-card">
+          <div class="case-head">
+            <span class="case-tag">가니쉬 복원</span>
+            <h3>테슬라 모델 Y 주니퍼 · 뒷범퍼 무광 가니쉬 복원</h3>
+          </div>
+          <p class="case-desc">주차 중 깊게 찍히고 긁힌 뒷범퍼 무광 가니쉬를 신품 교체 없이 엠보 질감 그대로 깔끔하게 복원했습니다.</p>
+          <div class="ba-grid">
+            <figure class="ba-item">
+              <img src="images/juniper-garnish-before.jpg" width="960" height="540" loading="lazy" decoding="async" alt="동탄 가니쉬복원 탑외형복원 테슬라 모델Y 주니퍼 뒷범퍼 무광 가니쉬 찍힘·스크래치 시공 전">
+              <figcaption class="ba-badge before">시공 전</figcaption>
+            </figure>
+            <figure class="ba-item">
+              <img src="images/juniper-garnish-after.jpg" width="960" height="540" loading="lazy" decoding="async" alt="동탄 가니쉬복원 탑외형복원 테슬라 모델Y 주니퍼 뒷범퍼 무광 가니쉬 복원 시공 후">
+              <figcaption class="ba-badge after">시공 후</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <div class="case-head">
+            <span class="case-tag">외형복원 · 자차보험</span>
+            <h3>제네시스 G80 · 조수석 앞·뒷도어 외형복원</h3>
+          </div>
+          <p class="case-desc">앞도어 끝단부터 뒷도어 하단, 휠 아치 경계까지 길게 긁힌 손상을 자차 보험 처리로 주변 패널과 어우러지게 복원했습니다.</p>
+          <div class="ba-grid">
+            <figure class="ba-item">
+              <img src="images/g80-door-before.jpg" width="960" height="540" loading="lazy" decoding="async" alt="동탄 외형복원 탑외형복원 제네시스 G80 조수석 뒷도어·휠 아치 스크래치 시공 전">
+              <figcaption class="ba-badge before">시공 전</figcaption>
+            </figure>
+            <figure class="ba-item">
+              <img src="images/g80-door-after.jpg" width="960" height="540" loading="lazy" decoding="async" alt="동탄 외형복원 탑외형복원 제네시스 G80 조수석 뒷도어·휠 아치 복원 시공 후">
+              <figcaption class="ba-badge after">시공 후</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <div class="case-head">
+            <span class="case-tag">외형복원 · 덴트</span>
+            <h3>기아 셀토스 · 운전석 뒷도어 외형복원</h3>
+          </div>
+          <p class="case-desc">뒷도어 하단에 넓게 찌그러지고 접힌 손상을 면과 라인이 살아나도록 깔끔하게 복원했습니다.</p>
+          <div class="ba-grid">
+            <figure class="ba-item">
+              <img src="images/seltos-door-before.jpg" width="960" height="540" loading="lazy" decoding="async" alt="동탄 외형복원 탑외형복원 기아 셀토스 운전석 뒷도어 덴트 시공 전">
+              <figcaption class="ba-badge before">시공 전</figcaption>
+            </figure>
+            <figure class="ba-item">
+              <img src="images/seltos-door-after.jpg" width="960" height="540" loading="lazy" decoding="async" alt="동탄 외형복원 탑외형복원 기아 셀토스 운전석 뒷도어 복원 시공 후">
+              <figcaption class="ba-badge after">시공 후</figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+
+      <div class="gallery-more">
+        <a href="https://m.blog.naver.com/spyskin" target="_blank" rel="noopener">블로그에서 작업 과정 더 보기 →</a>
+      </div>
+    </section>
+
     <div class="sec-head">
       <h2>자주 묻는 질문</h2>
       <p>사진을 문자로 먼저 보내주시면 교체와 복원 중 유리한 방향을 바로 안내해 드립니다.</p>
@@ -753,7 +986,7 @@
         <div class="channel-links">
           <a class="ch-btn" href="https://m.blog.naver.com/spyskin" target="_blank" rel="noopener">
             <span>네이버 블로그 · 탑외형복원</span>
-            <span class="sub">이웃 5,380+ →</span>
+            <span class="sub">이웃 5,420+ →</span>
           </a>
           <a class="ch-btn" href="https://www.youtube.com/@selfcar" target="_blank" rel="noopener">
             <span>유튜브 · 셀프카케어 (@selfcar)</span>
@@ -766,7 +999,7 @@
 
   <div class="sticky-bar">
     <a class="sticky-call" href="tel:010-4459-7212">📞 전화 상담</a>
-    <a class="sticky-blog" href="https://m.blog.naver.com/spyskin" target="_blank" rel="noopener">작업사진 보기</a>
+    <a class="sticky-blog" href="#gallery">작업사진 보기</a>
   </div>
 
 <script>
